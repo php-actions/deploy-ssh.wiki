@@ -33,5 +33,7 @@ The above command will stream the archive data to the example.com server via SSH
 Usage notes
 -----------
 
-// TODO: Using absolute paths - when extracted, how are they managed?
+When extracting an archive created with absolute paths, the current directory will be treated as the root directory. For example, an archive extracted with `tar -cf example.tar /var/www/example` will extract to include the `var` directory in the current working directory.
+
+// TODO: How to manage the above absolute path condition?
 // TODO: User ownership - is it possible to change ownership to the remote user? Is that the most appropriate in our case?
